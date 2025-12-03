@@ -1,0 +1,6 @@
+1. make empty repo
+2. in new folder git clone <new repo's url>
+3. copy paste code folders and files
+4. git add .
+5. git commit -a -m "msg"
+6. git push
